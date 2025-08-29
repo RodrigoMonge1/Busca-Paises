@@ -1,0 +1,34 @@
+/* Tailwind v4 */
+@import "tailwindcss";
+
+/* Base */
+@layer base {
+  html { @apply font-sans; }
+  body { @apply bg-slate-50 text-slate-800; }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-lg px-3 py-2 transition shadow-sm;
+  }
+
+  /* variantes*/
+  .btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700;
+  }
+  .btn-ghost {
+    @apply bg-gray-100 hover:bg-gray-200 text-gray-800;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-slate-800 shadow-sm
+    placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 focus:border-transparent;
+  }
+
+  .card { @apply rounded-2xl border border-slate-100 bg-white p-4 shadow-sm; }
+
+  .chip { @apply inline-flex items-center rounded-full bg-sky-100 px-2.5 py-0.5 text-xs font-medium text-sky-800 ring-1 ring-inset ring-sky-200; }
+  .chip-outline { @apply bg-white text-slate-700 ring-slate-200; }
+  .chip-soft { @apply bg-violet-50 text-violet-700 ring-violet-200; }
+  .title-gradient { @apply bg-gradient-to-r from-slate-900 to-slate-600 bg-clip-text text-transparent; }
+}
